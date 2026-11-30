@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@layer utilities {
+.font-arcade{font-family:'Anton',Impact,'Arial Black',sans-serif;letter-spacing:.03em}
+.font-condensed{font-family:'Teko',Impact,sans-serif}
+.font-stencil{font-family:'Black Ops One',Impact,sans-serif}
+.font-led{font-family:'Share Tech Mono',monospace}
+.arcade-stroke{-webkit-text-stroke:2px #000;paint-order:stroke fill;text-shadow:3px 3px 0 #000,-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000}
+.arcade-stroke-sm{-webkit-text-stroke:1.4px #000;paint-order:stroke fill;text-shadow:2px 2px 0 #000,-1px -1px 0 #000}
+.arcade-stroke-lg{-webkit-text-stroke:3.5px #000;paint-order:stroke fill;text-shadow:4px 5px 0 #000,-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000}
+.brush-banner{clip-path:polygon(0 0,98% 0,100% 35%,95% 65%,99% 100%,0 100%)}
+}
+@keyframes combo-pop{0%{transform:scale(1.45) rotate(-4deg)}60%{transform:scale(.95) rotate(1deg)}100%{transform:scale(1) rotate(0)}}
+.animate-combo-pop{animation:combo-pop .16s cubic-bezier(.18,.89,.32,1.28) forwards}
